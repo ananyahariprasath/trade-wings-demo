@@ -3,6 +3,6 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  base: "/tradewingsdemo/",
+  base: "/trade-wings-demo/",
   plugins: [react(), tailwindcss()],
 });
