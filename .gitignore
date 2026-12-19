@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vite/
+.git-backup-before-new-repo/
+.DS_Store
+*.log
